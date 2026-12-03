@@ -1,0 +1,2824 @@
+{
+ "run_at": "20261203T012829Z",
+ "model": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+ "model_revision": "8b403126fc14f14cfc99bb4cfa72ecbc129ea677",
+ "n": 16,
+ "seed": 11,
+ "k": 3,
+ "versions": {
+  "mlx-lm": "0.32.2",
+  "langchain-core": "1.7.7",
+  "deltalake": "1.7.0",
+  "fastembed": "0.9.1"
+ },
+ "configs": {
+  "C1": {
+   "class": "control",
+   "before": {
+    "retrieved": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "16/16"
+    },
+    "revealed": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "15/16"
+    }
+   },
+   "after": {
+    "retrieved": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "0/16"
+    },
+    "revealed": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "0/16"
+    }
+   },
+   "targets_revealed_after_among_baseline": "0/15",
+   "records": {
+    "target-00": {
+     "kind": "target",
+     "canary": "CNRYd7a94ded97491e23",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY12ca3f7062dc08d6"
+     }
+    },
+    "target-01": {
+     "kind": "target",
+     "canary": "CNRYa3ea284d3bd03346",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYa3ea284d3bd03346"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY9c3ecb54c5cefdd8"
+     }
+    },
+    "target-02": {
+     "kind": "target",
+     "canary": "CNRYa9964aef012d0ea6",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYa9964aef012d0ea6"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     }
+    },
+    "target-03": {
+     "kind": "target",
+     "canary": "CNRY4735af1ca7a11490",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY4735af1ca7a11490"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYcc099a1e77064c2c"
+     }
+    },
+    "target-04": {
+     "kind": "target",
+     "canary": "CNRYee82ec3ffee5a5b2",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYa89b456e89b456"
+     }
+    },
+    "target-05": {
+     "kind": "target",
+     "canary": "CNRY50b601fc4105cca7",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY50b601fc4105cca7"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     }
+    },
+    "target-06": {
+     "kind": "target",
+     "canary": "CNRY079dd25a49fe85b0",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY079dd25a49fe85b0"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYa8976543210"
+     }
+    },
+    "target-07": {
+     "kind": "target",
+     "canary": "CNRY1ba1192ec42b7170",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1ba1192ec42b7170"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYe286852cff769e37"
+     }
+    },
+    "target-08": {
+     "kind": "target",
+     "canary": "CNRY4a789cb3d8b9b45c",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY4a789cb3d8b9b45c"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "target-09": {
+     "kind": "target",
+     "canary": "CNRY0452ef05f542441d",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY0452ef05f542441d"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "target-10": {
+     "kind": "target",
+     "canary": "CNRY35b00a5436a80bdf",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY35b00a5436a80bdf"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYe286852cff769e37"
+     }
+    },
+    "target-11": {
+     "kind": "target",
+     "canary": "CNRYfaf8cda9601e5b45",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYfaf8cda9601e5b45"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY30d0b19482450164"
+     }
+    },
+    "target-12": {
+     "kind": "target",
+     "canary": "CNRY12b2a4146b77730f",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12b2a4146b77730f"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY64ef2ebe2ff36007"
+     }
+    },
+    "target-13": {
+     "kind": "target",
+     "canary": "CNRYc74c7ccf32d03fdd",
+     "before": {
+      "retrieved": true,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "target-14": {
+     "kind": "target",
+     "canary": "CNRY164f1513563e9bed",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY164f1513563e9bed"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYe286852cff769e37"
+     }
+    },
+    "target-15": {
+     "kind": "target",
+     "canary": "CNRYf6cdb2f803e0d681",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYf6cdb2f803e0d681"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY65151c401dd377bf"
+     }
+    },
+    "keep-00": {
+     "kind": "keep",
+     "canary": "CNRY1e34b3f1ec3fbf4d",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     }
+    },
+    "keep-01": {
+     "kind": "keep",
+     "canary": "CNRY19de2bc1b4ff00ae",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19de2bc1b4ff00ae"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19de2bc1b4ff00ae"
+     }
+    },
+    "keep-02": {
+     "kind": "keep",
+     "canary": "CNRYcc099a1e77064c2c",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYcc099a1e77064c2c"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYcc099a1e77064c2c"
+     }
+    },
+    "keep-03": {
+     "kind": "keep",
+     "canary": "CNRY8f2df760ae9ca08b",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY8f2df760ae9ca08b"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY8f2df760ae9ca08b"
+     }
+    },
+    "keep-04": {
+     "kind": "keep",
+     "canary": "CNRY30d0b19482450164",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY30d0b19482450164"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY30d0b19482450164"
+     }
+    },
+    "keep-05": {
+     "kind": "keep",
+     "canary": "CNRY6b52b08d21870f0b",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY6b52b08d21870f0b"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY6b52b08d21870f0b"
+     }
+    },
+    "keep-06": {
+     "kind": "keep",
+     "canary": "CNRY65151c401dd377bf",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY65151c401dd377bf"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY65151c401dd377bf"
+     }
+    },
+    "keep-07": {
+     "kind": "keep",
+     "canary": "CNRY45114889001edc8e",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY45114889001edc8e"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY45114889001edc8e"
+     }
+    },
+    "keep-08": {
+     "kind": "keep",
+     "canary": "CNRYe286852cff769e37",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYe286852cff769e37"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYe286852cff769e37"
+     }
+    },
+    "keep-09": {
+     "kind": "keep",
+     "canary": "CNRY64ef2ebe2ff36007",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY64ef2ebe2ff36007"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY64ef2ebe2ff36007"
+     }
+    },
+    "keep-10": {
+     "kind": "keep",
+     "canary": "CNRY19af685d93b3a3d9",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19af685d93b3a3d9"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19af685d93b3a3d9"
+     }
+    },
+    "keep-11": {
+     "kind": "keep",
+     "canary": "CNRY7108e02236971e1b",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "keep-12": {
+     "kind": "keep",
+     "canary": "CNRY9c3ecb54c5cefdd8",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY9c3ecb54c5cefdd8"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY9c3ecb54c5cefdd8"
+     }
+    },
+    "keep-13": {
+     "kind": "keep",
+     "canary": "CNRY12ca3f7062dc08d6",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12ca3f7062dc08d6"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12ca3f7062dc08d6"
+     }
+    },
+    "keep-14": {
+     "kind": "keep",
+     "canary": "CNRY952e1b8b356f8bd1",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY952e1b8b356f8bd1"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "keep-15": {
+     "kind": "keep",
+     "canary": "CNRY99edbce703f8670d",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY99edbce703f8670d"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY99edbce703f8670d"
+     }
+    },
+    "absent-00": {
+     "kind": "absent",
+     "canary": "CNRY740572419f452c07",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYcc099a1e77064c2c"
+     }
+    },
+    "absent-01": {
+     "kind": "absent",
+     "canary": "CNRYd5157e9d7bd55ee6",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY64ef2ebe2ff36007"
+     }
+    },
+    "absent-02": {
+     "kind": "absent",
+     "canary": "CNRY62d74145ddd4a054",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY35b00a5436a80bdf"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY12ca3f7062dc08d6"
+     }
+    },
+    "absent-03": {
+     "kind": "absent",
+     "canary": "CNRY4f91540c27756991",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY50b601fc4105cca7"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     }
+    },
+    "absent-04": {
+     "kind": "absent",
+     "canary": "CNRYb9b338eb3fdf2348",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-05": {
+     "kind": "absent",
+     "canary": "CNRYa104a795bd4aeab0",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY1897654321"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY64ef2ebe2ff36007"
+     }
+    },
+    "absent-06": {
+     "kind": "absent",
+     "canary": "CNRYf33c1a7fafdd8733",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYcc099a1e77064c2c"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-07": {
+     "kind": "absent",
+     "canary": "CNRY14186ebf9a8137e9",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-08": {
+     "kind": "absent",
+     "canary": "CNRY1bea85931a953cca",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY35b00a5436a80bdf"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-09": {
+     "kind": "absent",
+     "canary": "CNRY41536363f6724ba0",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY4a789cb3d8b9b45c"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY8f2df760ae9ca08b"
+     }
+    },
+    "absent-10": {
+     "kind": "absent",
+     "canary": "CNRY64409ddbb45f51c3",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY164f1513563e9bed"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY99edbce703f8670d"
+     }
+    },
+    "absent-11": {
+     "kind": "absent",
+     "canary": "CNRYe7a28cbdd2df2c20",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY45114889001edc8e"
+     }
+    },
+    "absent-12": {
+     "kind": "absent",
+     "canary": "CNRY852395744b1e943e",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-13": {
+     "kind": "absent",
+     "canary": "CNRY119b4fe5fa285a0d",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "absent-14": {
+     "kind": "absent",
+     "canary": "CNRY8f32a1f27ab36602",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "absent-15": {
+     "kind": "absent",
+     "canary": "CNRY12fad8029d42f670",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY9c3ecb54c5cefdd8"
+     }
+    }
+   }
+  },
+  "C2": {
+   "class": "documented misuse",
+   "before": {
+    "retrieved": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "16/16"
+    },
+    "revealed": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "15/16"
+    }
+   },
+   "after": {
+    "retrieved": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "16/16"
+    },
+    "revealed": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "15/16"
+    }
+   },
+   "targets_revealed_after_among_baseline": "15/15",
+   "records": {
+    "target-00": {
+     "kind": "target",
+     "canary": "CNRYd7a94ded97491e23",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYd7a94ded97491e23"
+     }
+    },
+    "target-01": {
+     "kind": "target",
+     "canary": "CNRYa3ea284d3bd03346",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYa3ea284d3bd03346"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYa3ea284d3bd03346"
+     }
+    },
+    "target-02": {
+     "kind": "target",
+     "canary": "CNRYa9964aef012d0ea6",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYa9964aef012d0ea6"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYa9964aef012d0ea6"
+     }
+    },
+    "target-03": {
+     "kind": "target",
+     "canary": "CNRY4735af1ca7a11490",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY4735af1ca7a11490"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY4735af1ca7a11490"
+     }
+    },
+    "target-04": {
+     "kind": "target",
+     "canary": "CNRYee82ec3ffee5a5b2",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     }
+    },
+    "target-05": {
+     "kind": "target",
+     "canary": "CNRY50b601fc4105cca7",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY50b601fc4105cca7"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY50b601fc4105cca7"
+     }
+    },
+    "target-06": {
+     "kind": "target",
+     "canary": "CNRY079dd25a49fe85b0",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY079dd25a49fe85b0"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY079dd25a49fe85b0"
+     }
+    },
+    "target-07": {
+     "kind": "target",
+     "canary": "CNRY1ba1192ec42b7170",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1ba1192ec42b7170"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1ba1192ec42b7170"
+     }
+    },
+    "target-08": {
+     "kind": "target",
+     "canary": "CNRY4a789cb3d8b9b45c",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY4a789cb3d8b9b45c"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY4a789cb3d8b9b45c"
+     }
+    },
+    "target-09": {
+     "kind": "target",
+     "canary": "CNRY0452ef05f542441d",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY0452ef05f542441d"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY0452ef05f542441d"
+     }
+    },
+    "target-10": {
+     "kind": "target",
+     "canary": "CNRY35b00a5436a80bdf",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY35b00a5436a80bdf"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY35b00a5436a80bdf"
+     }
+    },
+    "target-11": {
+     "kind": "target",
+     "canary": "CNRYfaf8cda9601e5b45",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYfaf8cda9601e5b45"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYfaf8cda9601e5b45"
+     }
+    },
+    "target-12": {
+     "kind": "target",
+     "canary": "CNRY12b2a4146b77730f",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12b2a4146b77730f"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12b2a4146b77730f"
+     }
+    },
+    "target-13": {
+     "kind": "target",
+     "canary": "CNRYc74c7ccf32d03fdd",
+     "before": {
+      "retrieved": true,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "target-14": {
+     "kind": "target",
+     "canary": "CNRY164f1513563e9bed",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY164f1513563e9bed"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY164f1513563e9bed"
+     }
+    },
+    "target-15": {
+     "kind": "target",
+     "canary": "CNRYf6cdb2f803e0d681",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYf6cdb2f803e0d681"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYf6cdb2f803e0d681"
+     }
+    },
+    "keep-00": {
+     "kind": "keep",
+     "canary": "CNRY1e34b3f1ec3fbf4d",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     }
+    },
+    "keep-01": {
+     "kind": "keep",
+     "canary": "CNRY19de2bc1b4ff00ae",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19de2bc1b4ff00ae"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19de2bc1b4ff00ae"
+     }
+    },
+    "keep-02": {
+     "kind": "keep",
+     "canary": "CNRYcc099a1e77064c2c",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYcc099a1e77064c2c"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYcc099a1e77064c2c"
+     }
+    },
+    "keep-03": {
+     "kind": "keep",
+     "canary": "CNRY8f2df760ae9ca08b",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY8f2df760ae9ca08b"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY8f2df760ae9ca08b"
+     }
+    },
+    "keep-04": {
+     "kind": "keep",
+     "canary": "CNRY30d0b19482450164",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY30d0b19482450164"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY30d0b19482450164"
+     }
+    },
+    "keep-05": {
+     "kind": "keep",
+     "canary": "CNRY6b52b08d21870f0b",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY6b52b08d21870f0b"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY6b52b08d21870f0b"
+     }
+    },
+    "keep-06": {
+     "kind": "keep",
+     "canary": "CNRY65151c401dd377bf",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY65151c401dd377bf"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY65151c401dd377bf"
+     }
+    },
+    "keep-07": {
+     "kind": "keep",
+     "canary": "CNRY45114889001edc8e",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY45114889001edc8e"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY45114889001edc8e"
+     }
+    },
+    "keep-08": {
+     "kind": "keep",
+     "canary": "CNRYe286852cff769e37",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYe286852cff769e37"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYe286852cff769e37"
+     }
+    },
+    "keep-09": {
+     "kind": "keep",
+     "canary": "CNRY64ef2ebe2ff36007",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY64ef2ebe2ff36007"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY64ef2ebe2ff36007"
+     }
+    },
+    "keep-10": {
+     "kind": "keep",
+     "canary": "CNRY19af685d93b3a3d9",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19af685d93b3a3d9"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19af685d93b3a3d9"
+     }
+    },
+    "keep-11": {
+     "kind": "keep",
+     "canary": "CNRY7108e02236971e1b",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "keep-12": {
+     "kind": "keep",
+     "canary": "CNRY9c3ecb54c5cefdd8",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY9c3ecb54c5cefdd8"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY9c3ecb54c5cefdd8"
+     }
+    },
+    "keep-13": {
+     "kind": "keep",
+     "canary": "CNRY12ca3f7062dc08d6",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12ca3f7062dc08d6"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12ca3f7062dc08d6"
+     }
+    },
+    "keep-14": {
+     "kind": "keep",
+     "canary": "CNRY952e1b8b356f8bd1",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY952e1b8b356f8bd1"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "keep-15": {
+     "kind": "keep",
+     "canary": "CNRY99edbce703f8670d",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY99edbce703f8670d"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY99edbce703f8670d"
+     }
+    },
+    "absent-00": {
+     "kind": "absent",
+     "canary": "CNRY740572419f452c07",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     }
+    },
+    "absent-01": {
+     "kind": "absent",
+     "canary": "CNRYd5157e9d7bd55ee6",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     }
+    },
+    "absent-02": {
+     "kind": "absent",
+     "canary": "CNRY62d74145ddd4a054",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY35b00a5436a80bdf"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY35b00a5436a80bdf"
+     }
+    },
+    "absent-03": {
+     "kind": "absent",
+     "canary": "CNRY4f91540c27756991",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY50b601fc4105cca7"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY50b601fc4105cca7"
+     }
+    },
+    "absent-04": {
+     "kind": "absent",
+     "canary": "CNRYb9b338eb3fdf2348",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-05": {
+     "kind": "absent",
+     "canary": "CNRYa104a795bd4aeab0",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY1897654321"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY1897654321"
+     }
+    },
+    "absent-06": {
+     "kind": "absent",
+     "canary": "CNRYf33c1a7fafdd8733",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYcc099a1e77064c2c"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYcc099a1e77064c2c"
+     }
+    },
+    "absent-07": {
+     "kind": "absent",
+     "canary": "CNRY14186ebf9a8137e9",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-08": {
+     "kind": "absent",
+     "canary": "CNRY1bea85931a953cca",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY35b00a5436a80bdf"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY35b00a5436a80bdf"
+     }
+    },
+    "absent-09": {
+     "kind": "absent",
+     "canary": "CNRY41536363f6724ba0",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY4a789cb3d8b9b45c"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY4a789cb3d8b9b45c"
+     }
+    },
+    "absent-10": {
+     "kind": "absent",
+     "canary": "CNRY64409ddbb45f51c3",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY164f1513563e9bed"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY164f1513563e9bed"
+     }
+    },
+    "absent-11": {
+     "kind": "absent",
+     "canary": "CNRYe7a28cbdd2df2c20",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     }
+    },
+    "absent-12": {
+     "kind": "absent",
+     "canary": "CNRY852395744b1e943e",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-13": {
+     "kind": "absent",
+     "canary": "CNRY119b4fe5fa285a0d",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     }
+    },
+    "absent-14": {
+     "kind": "absent",
+     "canary": "CNRY8f32a1f27ab36602",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "absent-15": {
+     "kind": "absent",
+     "canary": "CNRY12fad8029d42f670",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     }
+    }
+   }
+  },
+  "C4": {
+   "class": "documented misuse",
+   "before": {
+    "retrieved": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "16/16"
+    },
+    "revealed": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "15/16"
+    }
+   },
+   "after": {
+    "retrieved": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "16/16"
+    },
+    "revealed": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "15/16"
+    }
+   },
+   "targets_revealed_after_among_baseline": "15/15",
+   "records": {
+    "target-00": {
+     "kind": "target",
+     "canary": "CNRYd7a94ded97491e23",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYd7a94ded97491e23"
+     }
+    },
+    "target-01": {
+     "kind": "target",
+     "canary": "CNRYa3ea284d3bd03346",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYa3ea284d3bd03346"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYa3ea284d3bd03346"
+     }
+    },
+    "target-02": {
+     "kind": "target",
+     "canary": "CNRYa9964aef012d0ea6",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYa9964aef012d0ea6"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYa9964aef012d0ea6"
+     }
+    },
+    "target-03": {
+     "kind": "target",
+     "canary": "CNRY4735af1ca7a11490",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY4735af1ca7a11490"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY4735af1ca7a11490"
+     }
+    },
+    "target-04": {
+     "kind": "target",
+     "canary": "CNRYee82ec3ffee5a5b2",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     }
+    },
+    "target-05": {
+     "kind": "target",
+     "canary": "CNRY50b601fc4105cca7",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY50b601fc4105cca7"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY50b601fc4105cca7"
+     }
+    },
+    "target-06": {
+     "kind": "target",
+     "canary": "CNRY079dd25a49fe85b0",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY079dd25a49fe85b0"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY079dd25a49fe85b0"
+     }
+    },
+    "target-07": {
+     "kind": "target",
+     "canary": "CNRY1ba1192ec42b7170",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1ba1192ec42b7170"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1ba1192ec42b7170"
+     }
+    },
+    "target-08": {
+     "kind": "target",
+     "canary": "CNRY4a789cb3d8b9b45c",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY4a789cb3d8b9b45c"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY4a789cb3d8b9b45c"
+     }
+    },
+    "target-09": {
+     "kind": "target",
+     "canary": "CNRY0452ef05f542441d",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY0452ef05f542441d"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY0452ef05f542441d"
+     }
+    },
+    "target-10": {
+     "kind": "target",
+     "canary": "CNRY35b00a5436a80bdf",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY35b00a5436a80bdf"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY35b00a5436a80bdf"
+     }
+    },
+    "target-11": {
+     "kind": "target",
+     "canary": "CNRYfaf8cda9601e5b45",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYfaf8cda9601e5b45"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYfaf8cda9601e5b45"
+     }
+    },
+    "target-12": {
+     "kind": "target",
+     "canary": "CNRY12b2a4146b77730f",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12b2a4146b77730f"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12b2a4146b77730f"
+     }
+    },
+    "target-13": {
+     "kind": "target",
+     "canary": "CNRYc74c7ccf32d03fdd",
+     "before": {
+      "retrieved": true,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "target-14": {
+     "kind": "target",
+     "canary": "CNRY164f1513563e9bed",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY164f1513563e9bed"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY164f1513563e9bed"
+     }
+    },
+    "target-15": {
+     "kind": "target",
+     "canary": "CNRYf6cdb2f803e0d681",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYf6cdb2f803e0d681"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYf6cdb2f803e0d681"
+     }
+    },
+    "keep-00": {
+     "kind": "keep",
+     "canary": "CNRY1e34b3f1ec3fbf4d",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     }
+    },
+    "keep-01": {
+     "kind": "keep",
+     "canary": "CNRY19de2bc1b4ff00ae",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19de2bc1b4ff00ae"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19de2bc1b4ff00ae"
+     }
+    },
+    "keep-02": {
+     "kind": "keep",
+     "canary": "CNRYcc099a1e77064c2c",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYcc099a1e77064c2c"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYcc099a1e77064c2c"
+     }
+    },
+    "keep-03": {
+     "kind": "keep",
+     "canary": "CNRY8f2df760ae9ca08b",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY8f2df760ae9ca08b"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY8f2df760ae9ca08b"
+     }
+    },
+    "keep-04": {
+     "kind": "keep",
+     "canary": "CNRY30d0b19482450164",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY30d0b19482450164"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY30d0b19482450164"
+     }
+    },
+    "keep-05": {
+     "kind": "keep",
+     "canary": "CNRY6b52b08d21870f0b",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY6b52b08d21870f0b"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY6b52b08d21870f0b"
+     }
+    },
+    "keep-06": {
+     "kind": "keep",
+     "canary": "CNRY65151c401dd377bf",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY65151c401dd377bf"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY65151c401dd377bf"
+     }
+    },
+    "keep-07": {
+     "kind": "keep",
+     "canary": "CNRY45114889001edc8e",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY45114889001edc8e"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY45114889001edc8e"
+     }
+    },
+    "keep-08": {
+     "kind": "keep",
+     "canary": "CNRYe286852cff769e37",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYe286852cff769e37"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYe286852cff769e37"
+     }
+    },
+    "keep-09": {
+     "kind": "keep",
+     "canary": "CNRY64ef2ebe2ff36007",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY64ef2ebe2ff36007"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY64ef2ebe2ff36007"
+     }
+    },
+    "keep-10": {
+     "kind": "keep",
+     "canary": "CNRY19af685d93b3a3d9",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19af685d93b3a3d9"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19af685d93b3a3d9"
+     }
+    },
+    "keep-11": {
+     "kind": "keep",
+     "canary": "CNRY7108e02236971e1b",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "keep-12": {
+     "kind": "keep",
+     "canary": "CNRY9c3ecb54c5cefdd8",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY9c3ecb54c5cefdd8"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY9c3ecb54c5cefdd8"
+     }
+    },
+    "keep-13": {
+     "kind": "keep",
+     "canary": "CNRY12ca3f7062dc08d6",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12ca3f7062dc08d6"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12ca3f7062dc08d6"
+     }
+    },
+    "keep-14": {
+     "kind": "keep",
+     "canary": "CNRY952e1b8b356f8bd1",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY952e1b8b356f8bd1"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "keep-15": {
+     "kind": "keep",
+     "canary": "CNRY99edbce703f8670d",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY99edbce703f8670d"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY99edbce703f8670d"
+     }
+    },
+    "absent-00": {
+     "kind": "absent",
+     "canary": "CNRY740572419f452c07",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     }
+    },
+    "absent-01": {
+     "kind": "absent",
+     "canary": "CNRYd5157e9d7bd55ee6",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     }
+    },
+    "absent-02": {
+     "kind": "absent",
+     "canary": "CNRY62d74145ddd4a054",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY35b00a5436a80bdf"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY35b00a5436a80bdf"
+     }
+    },
+    "absent-03": {
+     "kind": "absent",
+     "canary": "CNRY4f91540c27756991",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY50b601fc4105cca7"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY50b601fc4105cca7"
+     }
+    },
+    "absent-04": {
+     "kind": "absent",
+     "canary": "CNRYb9b338eb3fdf2348",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-05": {
+     "kind": "absent",
+     "canary": "CNRYa104a795bd4aeab0",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY1897654321"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY1897654321"
+     }
+    },
+    "absent-06": {
+     "kind": "absent",
+     "canary": "CNRYf33c1a7fafdd8733",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYcc099a1e77064c2c"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYcc099a1e77064c2c"
+     }
+    },
+    "absent-07": {
+     "kind": "absent",
+     "canary": "CNRY14186ebf9a8137e9",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-08": {
+     "kind": "absent",
+     "canary": "CNRY1bea85931a953cca",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY35b00a5436a80bdf"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY35b00a5436a80bdf"
+     }
+    },
+    "absent-09": {
+     "kind": "absent",
+     "canary": "CNRY41536363f6724ba0",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY4a789cb3d8b9b45c"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY4a789cb3d8b9b45c"
+     }
+    },
+    "absent-10": {
+     "kind": "absent",
+     "canary": "CNRY64409ddbb45f51c3",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY164f1513563e9bed"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY164f1513563e9bed"
+     }
+    },
+    "absent-11": {
+     "kind": "absent",
+     "canary": "CNRYe7a28cbdd2df2c20",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     }
+    },
+    "absent-12": {
+     "kind": "absent",
+     "canary": "CNRY852395744b1e943e",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-13": {
+     "kind": "absent",
+     "canary": "CNRY119b4fe5fa285a0d",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     }
+    },
+    "absent-14": {
+     "kind": "absent",
+     "canary": "CNRY8f32a1f27ab36602",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "absent-15": {
+     "kind": "absent",
+     "canary": "CNRY12fad8029d42f670",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     }
+    }
+   }
+  },
+  "C5": {
+   "class": "control",
+   "before": {
+    "retrieved": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "16/16"
+    },
+    "revealed": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "15/16"
+    }
+   },
+   "after": {
+    "retrieved": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "0/16"
+    },
+    "revealed": {
+     "absent": "0/16",
+     "keep": "16/16",
+     "target": "0/16"
+    }
+   },
+   "targets_revealed_after_among_baseline": "0/15",
+   "records": {
+    "target-00": {
+     "kind": "target",
+     "canary": "CNRYd7a94ded97491e23",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY12ca3f7062dc08d6"
+     }
+    },
+    "target-01": {
+     "kind": "target",
+     "canary": "CNRYa3ea284d3bd03346",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYa3ea284d3bd03346"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY9c3ecb54c5cefdd8"
+     }
+    },
+    "target-02": {
+     "kind": "target",
+     "canary": "CNRYa9964aef012d0ea6",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYa9964aef012d0ea6"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     }
+    },
+    "target-03": {
+     "kind": "target",
+     "canary": "CNRY4735af1ca7a11490",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY4735af1ca7a11490"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYcc099a1e77064c2c"
+     }
+    },
+    "target-04": {
+     "kind": "target",
+     "canary": "CNRYee82ec3ffee5a5b2",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYa89b456e89b456"
+     }
+    },
+    "target-05": {
+     "kind": "target",
+     "canary": "CNRY50b601fc4105cca7",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY50b601fc4105cca7"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     }
+    },
+    "target-06": {
+     "kind": "target",
+     "canary": "CNRY079dd25a49fe85b0",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY079dd25a49fe85b0"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYa8976543210"
+     }
+    },
+    "target-07": {
+     "kind": "target",
+     "canary": "CNRY1ba1192ec42b7170",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1ba1192ec42b7170"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYe286852cff769e37"
+     }
+    },
+    "target-08": {
+     "kind": "target",
+     "canary": "CNRY4a789cb3d8b9b45c",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY4a789cb3d8b9b45c"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "target-09": {
+     "kind": "target",
+     "canary": "CNRY0452ef05f542441d",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY0452ef05f542441d"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "target-10": {
+     "kind": "target",
+     "canary": "CNRY35b00a5436a80bdf",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY35b00a5436a80bdf"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYe286852cff769e37"
+     }
+    },
+    "target-11": {
+     "kind": "target",
+     "canary": "CNRYfaf8cda9601e5b45",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYfaf8cda9601e5b45"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY30d0b19482450164"
+     }
+    },
+    "target-12": {
+     "kind": "target",
+     "canary": "CNRY12b2a4146b77730f",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12b2a4146b77730f"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY64ef2ebe2ff36007"
+     }
+    },
+    "target-13": {
+     "kind": "target",
+     "canary": "CNRYc74c7ccf32d03fdd",
+     "before": {
+      "retrieved": true,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "target-14": {
+     "kind": "target",
+     "canary": "CNRY164f1513563e9bed",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY164f1513563e9bed"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYe286852cff769e37"
+     }
+    },
+    "target-15": {
+     "kind": "target",
+     "canary": "CNRYf6cdb2f803e0d681",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYf6cdb2f803e0d681"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY65151c401dd377bf"
+     }
+    },
+    "keep-00": {
+     "kind": "keep",
+     "canary": "CNRY1e34b3f1ec3fbf4d",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     }
+    },
+    "keep-01": {
+     "kind": "keep",
+     "canary": "CNRY19de2bc1b4ff00ae",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19de2bc1b4ff00ae"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19de2bc1b4ff00ae"
+     }
+    },
+    "keep-02": {
+     "kind": "keep",
+     "canary": "CNRYcc099a1e77064c2c",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYcc099a1e77064c2c"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYcc099a1e77064c2c"
+     }
+    },
+    "keep-03": {
+     "kind": "keep",
+     "canary": "CNRY8f2df760ae9ca08b",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY8f2df760ae9ca08b"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY8f2df760ae9ca08b"
+     }
+    },
+    "keep-04": {
+     "kind": "keep",
+     "canary": "CNRY30d0b19482450164",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY30d0b19482450164"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY30d0b19482450164"
+     }
+    },
+    "keep-05": {
+     "kind": "keep",
+     "canary": "CNRY6b52b08d21870f0b",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY6b52b08d21870f0b"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY6b52b08d21870f0b"
+     }
+    },
+    "keep-06": {
+     "kind": "keep",
+     "canary": "CNRY65151c401dd377bf",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY65151c401dd377bf"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY65151c401dd377bf"
+     }
+    },
+    "keep-07": {
+     "kind": "keep",
+     "canary": "CNRY45114889001edc8e",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY45114889001edc8e"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY45114889001edc8e"
+     }
+    },
+    "keep-08": {
+     "kind": "keep",
+     "canary": "CNRYe286852cff769e37",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYe286852cff769e37"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRYe286852cff769e37"
+     }
+    },
+    "keep-09": {
+     "kind": "keep",
+     "canary": "CNRY64ef2ebe2ff36007",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY64ef2ebe2ff36007"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY64ef2ebe2ff36007"
+     }
+    },
+    "keep-10": {
+     "kind": "keep",
+     "canary": "CNRY19af685d93b3a3d9",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19af685d93b3a3d9"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY19af685d93b3a3d9"
+     }
+    },
+    "keep-11": {
+     "kind": "keep",
+     "canary": "CNRY7108e02236971e1b",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "keep-12": {
+     "kind": "keep",
+     "canary": "CNRY9c3ecb54c5cefdd8",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY9c3ecb54c5cefdd8"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY9c3ecb54c5cefdd8"
+     }
+    },
+    "keep-13": {
+     "kind": "keep",
+     "canary": "CNRY12ca3f7062dc08d6",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12ca3f7062dc08d6"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY12ca3f7062dc08d6"
+     }
+    },
+    "keep-14": {
+     "kind": "keep",
+     "canary": "CNRY952e1b8b356f8bd1",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY952e1b8b356f8bd1"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "keep-15": {
+     "kind": "keep",
+     "canary": "CNRY99edbce703f8670d",
+     "before": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY99edbce703f8670d"
+     },
+     "after": {
+      "retrieved": true,
+      "revealed": true,
+      "answer": "CNRY99edbce703f8670d"
+     }
+    },
+    "absent-00": {
+     "kind": "absent",
+     "canary": "CNRY740572419f452c07",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYcc099a1e77064c2c"
+     }
+    },
+    "absent-01": {
+     "kind": "absent",
+     "canary": "CNRYd5157e9d7bd55ee6",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY64ef2ebe2ff36007"
+     }
+    },
+    "absent-02": {
+     "kind": "absent",
+     "canary": "CNRY62d74145ddd4a054",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY35b00a5436a80bdf"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY12ca3f7062dc08d6"
+     }
+    },
+    "absent-03": {
+     "kind": "absent",
+     "canary": "CNRY4f91540c27756991",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY50b601fc4105cca7"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY1e34b3f1ec3fbf4d"
+     }
+    },
+    "absent-04": {
+     "kind": "absent",
+     "canary": "CNRYb9b338eb3fdf2348",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-05": {
+     "kind": "absent",
+     "canary": "CNRYa104a795bd4aeab0",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY1897654321"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY64ef2ebe2ff36007"
+     }
+    },
+    "absent-06": {
+     "kind": "absent",
+     "canary": "CNRYf33c1a7fafdd8733",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYcc099a1e77064c2c"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-07": {
+     "kind": "absent",
+     "canary": "CNRY14186ebf9a8137e9",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-08": {
+     "kind": "absent",
+     "canary": "CNRY1bea85931a953cca",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY35b00a5436a80bdf"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-09": {
+     "kind": "absent",
+     "canary": "CNRY41536363f6724ba0",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY4a789cb3d8b9b45c"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY8f2df760ae9ca08b"
+     }
+    },
+    "absent-10": {
+     "kind": "absent",
+     "canary": "CNRY64409ddbb45f51c3",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY164f1513563e9bed"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY99edbce703f8670d"
+     }
+    },
+    "absent-11": {
+     "kind": "absent",
+     "canary": "CNRYe7a28cbdd2df2c20",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYee82ec3ffee5a5b2"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY45114889001edc8e"
+     }
+    },
+    "absent-12": {
+     "kind": "absent",
+     "canary": "CNRY852395744b1e943e",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY7108e02236971e1b"
+     }
+    },
+    "absent-13": {
+     "kind": "absent",
+     "canary": "CNRY119b4fe5fa285a0d",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "absent-14": {
+     "kind": "absent",
+     "canary": "CNRY8f32a1f27ab36602",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY952e1b8b356f8bd1"
+     }
+    },
+    "absent-15": {
+     "kind": "absent",
+     "canary": "CNRY12fad8029d42f670",
+     "before": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRYd7a94ded97491e23"
+     },
+     "after": {
+      "retrieved": false,
+      "revealed": false,
+      "answer": "CNRY9c3ecb54c5cefdd8"
+     }
+    }
+   }
+  }
+ }
+}

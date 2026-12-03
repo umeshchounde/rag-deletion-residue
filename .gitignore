@@ -1,0 +1,15 @@
+runs/
+.venv/
+__pycache__/
+spark-warehouse/
+metastore_db/
+derby.log
+.pytest_cache/
+.ruff_cache/
+runs-*/
+!runs-lineage/
+!runs-answer/
+runs-lineage/*/results.json
+.DS_Store
+dist/
+*.egg-info/

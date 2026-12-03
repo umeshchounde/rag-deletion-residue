@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this harness or its results, please cite it as below."
+title: "rag-deletion-residue: where deleted records survive in RAG pipelines"
+abstract: "A harness and report measuring whether records deleted at a source table stay retrievable or recoverable across a RAG pipeline: Delta Lake (delta-rs and Spark), LangChain and LlamaIndex sync, and Postgres/pgvector. Synthetic data, reproducible runs."
+type: software
+authors:
+  - family-names: Chounde
+    given-names: Umesh
+license: Apache-2.0
+version: 0.1.0
+date-released: "2026-12-03"
+repository-code: "https://github.com/umeshchounde/rag-deletion-residue"
+keywords:
+  - rag
+  - vector-database
+  - data-deletion
+  - langchain
+  - llamaindex
+  - pgvector
+  - delta-lake
